@@ -1,0 +1,6 @@
+{
+  "name": "CineEditor",
+  "description": "Lightweight dark-mode multi-track video editor built for low-end laptops, with real canvas preview, keyframes, effects, audio waveforms, export, and a downloadable C++17/Qt6 v0.1 Windows desktop source kit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
